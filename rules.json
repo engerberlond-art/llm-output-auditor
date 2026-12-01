@@ -1,0 +1,11 @@
+{
+  "min_words": 15,
+  "max_words": 200,
+  "required_fields": ["id", "prompt", "response"],
+  "forbidden_phrases": [
+    "as an ai",
+    "i cannot verify",
+    "lorem ipsum"
+  ],
+  "require_valid_json_response": false
+}
