@@ -1,0 +1,12 @@
+[
+  {
+    "id": "out_001",
+    "prompt": "Summarize the quarterly revenue trend for consulting services.",
+    "response": "Consulting generated the highest net revenue among all service categories, supported by steady order volume and consistent pricing across client segments."
+  },
+  {
+    "id": "out_002",
+    "prompt": "Give a short risk note.",
+    "response": "As an AI, I cannot verify this."
+  }
+]
